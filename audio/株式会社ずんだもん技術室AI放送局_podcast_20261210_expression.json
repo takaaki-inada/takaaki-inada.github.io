@@ -1,0 +1,88 @@
+{
+    "events": [
+        {
+            "time": 0.0,
+            "expression": "非表示"
+        },
+        {
+            "time": 34.06,
+            "expression": "非表示"
+        },
+        {
+            "time": 48.031,
+            "expression": "通常"
+        },
+        {
+            "time": 60.552,
+            "expression": "キラキラ"
+        },
+        {
+            "time": 96.769,
+            "expression": "青ざめ"
+        },
+        {
+            "time": 126.693,
+            "expression": "にこ"
+        },
+        {
+            "time": 147.575,
+            "expression": "笑顔"
+        },
+        {
+            "time": 190.233,
+            "expression": "非表示"
+        },
+        {
+            "time": 201.644,
+            "expression": "通常"
+        },
+        {
+            "time": 230.76,
+            "expression": "ぐるぐる"
+        },
+        {
+            "time": 266.412,
+            "expression": "キラキラ"
+        },
+        {
+            "time": 288.808,
+            "expression": "にこ"
+        },
+        {
+            "time": 329.463,
+            "expression": "非表示"
+        },
+        {
+            "time": 347.455,
+            "expression": "通常"
+        },
+        {
+            "time": 380.155,
+            "expression": "通常"
+        },
+        {
+            "time": 410.561,
+            "expression": "青ざめ"
+        },
+        {
+            "time": 436.571,
+            "expression": "青ざめ"
+        },
+        {
+            "time": 451.673,
+            "expression": "怒り"
+        },
+        {
+            "time": 482.363,
+            "expression": "非表示"
+        },
+        {
+            "time": 489.518,
+            "expression": "てへ"
+        },
+        {
+            "time": 552.72,
+            "expression": "非表示"
+        }
+    ]
+}
