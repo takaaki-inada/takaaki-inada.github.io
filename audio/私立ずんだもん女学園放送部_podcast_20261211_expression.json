@@ -1,0 +1,96 @@
+{
+    "events": [
+        {
+            "time": 0.0,
+            "expression": "非表示"
+        },
+        {
+            "time": 32.0,
+            "expression": "非表示"
+        },
+        {
+            "time": 36.0,
+            "expression": "非表示"
+        },
+        {
+            "time": 70.806,
+            "expression": "非表示"
+        },
+        {
+            "time": 87.378,
+            "expression": "にこ"
+        },
+        {
+            "time": 116.163,
+            "expression": "キラキラ"
+        },
+        {
+            "time": 129.313,
+            "expression": "笑顔"
+        },
+        {
+            "time": 153.021,
+            "expression": "にこ"
+        },
+        {
+            "time": 173.475,
+            "expression": "照れ"
+        },
+        {
+            "time": 225.915,
+            "expression": "非表示"
+        },
+        {
+            "time": 235.959,
+            "expression": "通常"
+        },
+        {
+            "time": 257.917,
+            "expression": "にこ"
+        },
+        {
+            "time": 268.432,
+            "expression": "キラキラ"
+        },
+        {
+            "time": 291.404,
+            "expression": "笑顔"
+        },
+        {
+            "time": 320.859,
+            "expression": "てへ"
+        },
+        {
+            "time": 354.555,
+            "expression": "非表示"
+        },
+        {
+            "time": 365.793,
+            "expression": "通常"
+        },
+        {
+            "time": 393.17,
+            "expression": "閉じ目"
+        },
+        {
+            "time": 415.76,
+            "expression": "キラキラ"
+        },
+        {
+            "time": 429.241,
+            "expression": "笑顔"
+        },
+        {
+            "time": 438.209,
+            "expression": "にこ"
+        },
+        {
+            "time": 449.141,
+            "expression": "ハート"
+        },
+        {
+            "time": 474.99,
+            "expression": "非表示"
+        }
+    ]
+}
