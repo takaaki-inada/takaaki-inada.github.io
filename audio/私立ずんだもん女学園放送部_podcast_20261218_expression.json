@@ -1,0 +1,108 @@
+{
+    "events": [
+        {
+            "time": 0.0,
+            "expression": "非表示"
+        },
+        {
+            "time": 32.0,
+            "expression": "非表示"
+        },
+        {
+            "time": 36.0,
+            "expression": "非表示"
+        },
+        {
+            "time": 71.944,
+            "expression": "非表示"
+        },
+        {
+            "time": 91.101,
+            "expression": "通常"
+        },
+        {
+            "time": 123.481,
+            "expression": "にこ"
+        },
+        {
+            "time": 137.239,
+            "expression": "通常"
+        },
+        {
+            "time": 162.132,
+            "expression": "キラキラ"
+        },
+        {
+            "time": 182.514,
+            "expression": "通常"
+        },
+        {
+            "time": 204.72,
+            "expression": "笑顔"
+        },
+        {
+            "time": 243.886,
+            "expression": "非表示"
+        },
+        {
+            "time": 254.702,
+            "expression": "通常"
+        },
+        {
+            "time": 291.327,
+            "expression": "にこ"
+        },
+        {
+            "time": 299.656,
+            "expression": "通常"
+        },
+        {
+            "time": 321.921,
+            "expression": "キラキラ"
+        },
+        {
+            "time": 336.477,
+            "expression": "通常"
+        },
+        {
+            "time": 354.756,
+            "expression": "にこ"
+        },
+        {
+            "time": 375.893,
+            "expression": "笑顔"
+        },
+        {
+            "time": 412.381,
+            "expression": "非表示"
+        },
+        {
+            "time": 427.549,
+            "expression": "キラキラ"
+        },
+        {
+            "time": 439.387,
+            "expression": "通常"
+        },
+        {
+            "time": 465.249,
+            "expression": "にこ"
+        },
+        {
+            "time": 488.349,
+            "expression": "通常"
+        },
+        {
+            "time": 516.249,
+            "expression": "照れ"
+        },
+        {
+            "time": 563.822,
+            "expression": "通常"
+        },
+        {
+            "time": 627.649,
+            "expression": "非表示"
+        }
+    ]
+}
