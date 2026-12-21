@@ -1,0 +1,108 @@
+{
+    "events": [
+        {
+            "time": 0.0,
+            "expression": "非表示"
+        },
+        {
+            "time": 39.056,
+            "expression": "非表示"
+        },
+        {
+            "time": 43.581,
+            "expression": "キラキラ"
+        },
+        {
+            "time": 60.473,
+            "expression": "にこ"
+        },
+        {
+            "time": 74.74,
+            "expression": "通常"
+        },
+        {
+            "time": 86.077,
+            "expression": "笑顔"
+        },
+        {
+            "time": 96.699,
+            "expression": "キラキラ"
+        },
+        {
+            "time": 110.017,
+            "expression": "にこ"
+        },
+        {
+            "time": 119.167,
+            "expression": "笑顔"
+        },
+        {
+            "time": 147.112,
+            "expression": "非表示"
+        },
+        {
+            "time": 158.975,
+            "expression": "通常"
+        },
+        {
+            "time": 178.617,
+            "expression": "にこ"
+        },
+        {
+            "time": 198.484,
+            "expression": "キラキラ"
+        },
+        {
+            "time": 207.901,
+            "expression": "青ざめ"
+        },
+        {
+            "time": 225.443,
+            "expression": "笑顔"
+        },
+        {
+            "time": 264.311,
+            "expression": "非表示"
+        },
+        {
+            "time": 272.612,
+            "expression": "にこ"
+        },
+        {
+            "time": 295.56,
+            "expression": "キラキラ"
+        },
+        {
+            "time": 309.371,
+            "expression": "通常"
+        },
+        {
+            "time": 318.233,
+            "expression": "笑顔"
+        },
+        {
+            "time": 330.167,
+            "expression": "キラキラ"
+        },
+        {
+            "time": 353.096,
+            "expression": "笑顔"
+        },
+        {
+            "time": 376.129,
+            "expression": "にこ"
+        },
+        {
+            "time": 396.872,
+            "expression": "通常"
+        },
+        {
+            "time": 406.254,
+            "expression": "通常"
+        },
+        {
+            "time": 419.435,
+            "expression": "非表示"
+        }
+    ]
+}
