@@ -1,0 +1,92 @@
+{
+    "events": [
+        {
+            "time": 0.0,
+            "expression": "非表示"
+        },
+        {
+            "time": 39.559999999999995,
+            "expression": "非表示"
+        },
+        {
+            "time": 52.264,
+            "expression": "キラキラ"
+        },
+        {
+            "time": 93.153,
+            "expression": "笑顔"
+        },
+        {
+            "time": 122.043,
+            "expression": "通常"
+        },
+        {
+            "time": 135.737,
+            "expression": "キラキラ"
+        },
+        {
+            "time": 155.809,
+            "expression": "にこ"
+        },
+        {
+            "time": 205.48000000000002,
+            "expression": "非表示"
+        },
+        {
+            "time": 215.314,
+            "expression": "青ざめ"
+        },
+        {
+            "time": 254.444,
+            "expression": "通常"
+        },
+        {
+            "time": 279.869,
+            "expression": "にこ"
+        },
+        {
+            "time": 297.808,
+            "expression": "笑顔"
+        },
+        {
+            "time": 311.033,
+            "expression": "キラキラ"
+        },
+        {
+            "time": 331.786,
+            "expression": "笑顔"
+        },
+        {
+            "time": 374.909,
+            "expression": "非表示"
+        },
+        {
+            "time": 386.738,
+            "expression": "通常"
+        },
+        {
+            "time": 416.59,
+            "expression": "キラキラ"
+        },
+        {
+            "time": 451.154,
+            "expression": "にこ"
+        },
+        {
+            "time": 476.068,
+            "expression": "通常"
+        },
+        {
+            "time": 494.465,
+            "expression": "笑顔"
+        },
+        {
+            "time": 532.249,
+            "expression": "通常"
+        },
+        {
+            "time": 593.3,
+            "expression": "非表示"
+        }
+    ]
+}
