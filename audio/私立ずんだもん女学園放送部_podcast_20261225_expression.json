@@ -1,0 +1,104 @@
+{
+    "events": [
+        {
+            "time": 0.0,
+            "expression": "非表示"
+        },
+        {
+            "time": 32.0,
+            "expression": "非表示"
+        },
+        {
+            "time": 36.0,
+            "expression": "非表示"
+        },
+        {
+            "time": 110.55900000000001,
+            "expression": "非表示"
+        },
+        {
+            "time": 127.73,
+            "expression": "通常"
+        },
+        {
+            "time": 156.867,
+            "expression": "通常"
+        },
+        {
+            "time": 190.717,
+            "expression": "通常"
+        },
+        {
+            "time": 235.607,
+            "expression": "通常"
+        },
+        {
+            "time": 265.64,
+            "expression": "通常"
+        },
+        {
+            "time": 328.633,
+            "expression": "非表示"
+        },
+        {
+            "time": 359.519,
+            "expression": "通常"
+        },
+        {
+            "time": 386.235,
+            "expression": "通常"
+        },
+        {
+            "time": 434.901,
+            "expression": "通常"
+        },
+        {
+            "time": 466.557,
+            "expression": "通常"
+        },
+        {
+            "time": 538.27,
+            "expression": "非表示"
+        },
+        {
+            "time": 570.331,
+            "expression": "通常"
+        },
+        {
+            "time": 598.389,
+            "expression": "通常"
+        },
+        {
+            "time": 632.164,
+            "expression": "通常"
+        },
+        {
+            "time": 639.223,
+            "expression": "通常"
+        },
+        {
+            "time": 696.874,
+            "expression": "通常"
+        },
+        {
+            "time": 746.103,
+            "expression": "非表示"
+        },
+        {
+            "time": 768.501,
+            "expression": "通常"
+        },
+        {
+            "time": 816.313,
+            "expression": "通常"
+        },
+        {
+            "time": 867.695,
+            "expression": "通常"
+        },
+        {
+            "time": 950.362,
+            "expression": "非表示"
+        }
+    ]
+}
